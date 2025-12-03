@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "PJNfjjNjut4=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\jdieh\\RiderProjects\\AoC-25_fs\\AoC_25_fs\\AoC_25_fs.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jdieh\\.nuget\\packages\\fsharp.core\\10.0.100\\fsharp.core.10.0.100.nupkg.sha512"
+  ],
+  "logs": []
+}

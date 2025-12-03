@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="AoC_25_fs">
+    <resource name="FSharpSignatureData.AoC_25_fs" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.AoC_25_fs" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.AoC_25_fs" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.AoC_25_fs" action="remove"></resource>
+    <resource name="FSharpOptimizationData.AoC_25_fs" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.AoC_25_fs" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.AoC_25_fs" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.AoC_25_fs" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.AoC_25_fs" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.AoC_25_fs" action="remove"></resource>
+  </assembly>
+</linker>
